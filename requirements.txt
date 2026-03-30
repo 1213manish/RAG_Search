@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+sentence-transformers
+faiss-cpu
+langchain-google-genai
+python-dotenv
+unstructured
+python-docx
+openpyxl
