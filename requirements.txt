@@ -9,3 +9,4 @@ python-dotenv
 unstructured
 python-docx
 openpyxl
+langchain-groq

@@ -32,3 +32,4 @@ ENV/
 # Project specific
 faiss_store/
 data/
+result.txt

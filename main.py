@@ -1,4 +1,7 @@
 import os
+import sys
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding='utf-8')
 from src.data_loader import load_all_documents
 from src.vectorstore import FaissVectorStore
 from src.search import RAGSearch
